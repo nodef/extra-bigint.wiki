@@ -34,3 +34,4 @@ bigint.root(-16n, 2n);
 [:package:]: https://www.npmjs.com/package/@extra-bigint/root
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/root.min
 [:ledger:]: https://unpkg.com/@extra-bigint/root/
+[:vhs:]: https://asciinema.org/a/342777

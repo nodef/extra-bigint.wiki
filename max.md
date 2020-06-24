@@ -26,3 +26,4 @@ bigint.max();
 [:package:]: https://www.npmjs.com/package/@extra-bigint/max
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/max.min
 [:ledger:]: https://unpkg.com/@extra-bigint/max/
+[:vhs:]: https://asciinema.org/a/342775

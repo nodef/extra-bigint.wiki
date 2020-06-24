@@ -28,3 +28,4 @@ bigint.isPrime(21n);
 [:package:]: https://www.npmjs.com/package/@extra-bigint/is-prime
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/is-prime.min
 [:ledger:]: https://unpkg.com/@extra-bigint/is-prime/
+[:vhs:]: https://asciinema.org/a/342774

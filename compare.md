@@ -28,3 +28,4 @@ bigint.compare(5n, 2n);
 [:package:]: https://www.npmjs.com/package/@extra-bigint/compare
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/compare.min
 [:ledger:]: https://unpkg.com/@extra-bigint/compare/
+[:vhs:]: https://asciinema.org/a/342773

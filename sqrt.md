@@ -28,3 +28,4 @@ bigint.sqrt(-16n, 2n);
 [:package:]: https://www.npmjs.com/package/@extra-bigint/sqrt
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/sqrt.min
 [:ledger:]: https://unpkg.com/@extra-bigint/sqrt/
+[:vhs:]: https://asciinema.org/a/342779

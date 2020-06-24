@@ -27,3 +27,4 @@ bigint.cbrt(-27n);
 [:package:]: https://www.npmjs.com/package/@extra-bigint/cbrt
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/cbrt.min
 [:ledger:]: https://unpkg.com/@extra-bigint/cbrt/
+[:vhs:]: https://asciinema.org/a/342772

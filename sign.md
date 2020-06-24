@@ -27,3 +27,4 @@ bigint.sign(0n);
 [:package:]: https://www.npmjs.com/package/@extra-bigint/sign
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/sign.min
 [:ledger:]: https://unpkg.com/@extra-bigint/sign/
+[:vhs:]: https://asciinema.org/a/342778
