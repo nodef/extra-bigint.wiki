@@ -25,7 +25,6 @@ bigint.isPrime(21n);
 - [Prime number](https://en.wikipedia.org/wiki/Prime_number)
 
 [:running:]: https://npm.runkit.com/@extra-bigint/is-prime
-[:vhs:]: https://asciinema.org/a/TODO
 [:package:]: https://www.npmjs.com/package/@extra-bigint/is-prime
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/is-prime.min
 [:ledger:]: https://unpkg.com/@extra-bigint/is-prime/

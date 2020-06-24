@@ -31,7 +31,6 @@ bigint.root(-16n, 2n);
 - [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method)
 
 [:running:]: https://npm.runkit.com/@extra-bigint/root
-[:vhs:]: https://asciinema.org/a/TODO
 [:package:]: https://www.npmjs.com/package/@extra-bigint/root
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/root.min
 [:ledger:]: https://unpkg.com/@extra-bigint/root/

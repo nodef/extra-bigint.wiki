@@ -23,7 +23,6 @@ bigint.min();
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
 
 [:running:]: https://npm.runkit.com/@extra-bigint/min
-[:vhs:]: https://asciinema.org/a/TODO
 [:package:]: https://www.npmjs.com/package/@extra-bigint/min
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/min.min
 [:ledger:]: https://unpkg.com/@extra-bigint/min/

@@ -24,7 +24,6 @@ bigint.cbrt(-27n);
 - [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method)
 
 [:running:]: https://npm.runkit.com/@extra-bigint/cbrt
-[:vhs:]: https://asciinema.org/a/TODO
 [:package:]: https://www.npmjs.com/package/@extra-bigint/cbrt
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/cbrt.min
 [:ledger:]: https://unpkg.com/@extra-bigint/cbrt/

@@ -25,7 +25,6 @@ bigint.compare(5n, 2n);
 - [String.prototype.localeCompare: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)
 
 [:running:]: https://npm.runkit.com/@extra-bigint/compare
-[:vhs:]: https://asciinema.org/a/TODO
 [:package:]: https://www.npmjs.com/package/@extra-bigint/compare
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/compare.min
 [:ledger:]: https://unpkg.com/@extra-bigint/compare/

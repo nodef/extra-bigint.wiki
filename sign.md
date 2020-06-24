@@ -24,7 +24,6 @@ bigint.sign(0n);
 - [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
 
 [:running:]: https://npm.runkit.com/@extra-bigint/sign
-[:vhs:]: https://asciinema.org/a/TODO
 [:package:]: https://www.npmjs.com/package/@extra-bigint/sign
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/sign.min
 [:ledger:]: https://unpkg.com/@extra-bigint/sign/

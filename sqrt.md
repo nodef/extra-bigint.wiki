@@ -25,7 +25,6 @@ bigint.sqrt(-16n, 2n);
 - [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method)
 
 [:running:]: https://npm.runkit.com/@extra-bigint/sqrt
-[:vhs:]: https://asciinema.org/a/TODO
 [:package:]: https://www.npmjs.com/package/@extra-bigint/sqrt
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/sqrt.min
 [:ledger:]: https://unpkg.com/@extra-bigint/sqrt/
