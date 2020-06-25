@@ -24,7 +24,6 @@ bigint.modp(1n, -10n);
 
 - [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
 
-[:ledger:]: https://unpkg.com/@extra-math/modp/
 [:running:]: https://npm.runkit.com/@extra-bigint/modp
 [:package:]: https://www.npmjs.com/package/@extra-bigint/modp
 [:moon:]: https://www.npmjs.com/package/@extra-bigint/modp.min
