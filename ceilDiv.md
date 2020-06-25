@@ -1,8 +1,8 @@
-Gets remainder of x/y with sign of y (floored division). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives value ≥ x/y. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 > Similar: [ceilDiv], [floorDiv].
 
 ```javascript
-bigint.mod(x, y);
+bigint.ceilDiv(x, y);
 // x: dividend
 // y: divisor
 ```
@@ -27,3 +27,10 @@ bigint.ceilDiv(-1n, -10n);
 
 - [Math.ceil: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/ceil)
 
+[ceilDiv]: https://github.com/nodef/extra-bigint/wiki/ceilDiv
+[floorDiv]: https://github.com/nodef/extra-bigint/wiki/floorDiv
+[:running:]: https://npm.runkit.com/@extra-bigint/ceil-div
+[:vhs:]: https://asciinema.org/a/343057
+[:package:]: https://www.npmjs.com/package/@extra-bigint/ceil-div
+[:moon:]: https://www.npmjs.com/package/@extra-bigint/ceil-div.min
+[:ledger:]: https://unpkg.com/@extra-bigint/ceil-div/
