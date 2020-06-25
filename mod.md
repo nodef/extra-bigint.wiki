@@ -2,7 +2,7 @@ Gets remainder of x/y with sign of y (floored division). [:running:] [:vhs:] [:p
 > Similar: [rem], [mod], [modp].
 
 ```javascript
-math.mod(x, y);
+bigint.mod(x, y);
 // x: dividend
 // y: divisor
 ```
@@ -24,3 +24,11 @@ bigint.mod(1n, -10n);
 
 - [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
 
+[rem]: https://github.com/nodef/extra-bigint/wiki/rem
+[mod]: https://github.com/nodef/extra-bigint/wiki/mod
+[modp]: https://github.com/nodef/extra-bigint/wiki/modp
+[:running:]: https://npm.runkit.com/@extra-bigint/mod
+[:vhs:]: https://asciinema.org/a/343052
+[:package:]: https://www.npmjs.com/package/@extra-bigint/mod
+[:moon:]: https://www.npmjs.com/package/@extra-bigint/mod.min
+[:ledger:]: https://unpkg.com/@extra-bigint/mod/
