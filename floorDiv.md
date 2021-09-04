@@ -1,5 +1,15 @@
-Gives value ≤ x/y. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives value ≤ x/y.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-bigint/floor-div),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
+🏃 [RunKit](https://npm.runkit.com/@extra-bigint/floor-div),
+🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/floor-div.min),
+📜 [Files](https://unpkg.com/@extra-bigint/floor-div/),
+📰 [JSDoc](https://nodef.github.io/extra-bigint/),
+📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+
 > Similar: [ceilDiv], [floorDiv].
+
+<br>
 
 ```javascript
 bigint.floorDiv(x, y);
@@ -23,14 +33,13 @@ bigint.floorDiv(-1n, -10n);
 // 0n
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.floor: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/floor)
 
 [ceilDiv]: https://github.com/nodef/extra-bigint/wiki/ceilDiv
 [floorDiv]: https://github.com/nodef/extra-bigint/wiki/floorDiv
-[:running:]: https://npm.runkit.com/@extra-bigint/floor-div
-[:vhs:]: https://asciinema.org/a/343058
-[:package:]: https://www.npmjs.com/package/@extra-bigint/floor-div
-[:moon:]: https://www.npmjs.com/package/@extra-bigint/floor-div.min
-[:ledger:]: https://unpkg.com/@extra-bigint/floor-div/

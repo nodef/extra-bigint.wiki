@@ -1,4 +1,13 @@
-Gives sign of value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives sign of value.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-bigint/sign),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
+🏃 [RunKit](https://npm.runkit.com/@extra-bigint/sign),
+🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/sign.min),
+📜 [Files](https://unpkg.com/@extra-bigint/sign/),
+📰 [JSDoc](https://nodef.github.io/extra-bigint/),
+📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+
+<br>
 
 ```javascript
 bigint.sign(x);
@@ -19,12 +28,10 @@ bigint.sign(0n);
 // 0n
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
-
-[:running:]: https://npm.runkit.com/@extra-bigint/sign
-[:package:]: https://www.npmjs.com/package/@extra-bigint/sign
-[:moon:]: https://www.npmjs.com/package/@extra-bigint/sign.min
-[:ledger:]: https://unpkg.com/@extra-bigint/sign/
-[:vhs:]: https://asciinema.org/a/342778

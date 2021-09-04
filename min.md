@@ -1,4 +1,13 @@
-Gives smallest value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives smallest value.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-bigint/min),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
+🏃 [RunKit](https://npm.runkit.com/@extra-bigint/min),
+🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/min.min),
+📜 [Files](https://unpkg.com/@extra-bigint/min/),
+📰 [JSDoc](https://nodef.github.io/extra-bigint/),
+📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+
+<br>
 
 ```javascript
 bigint.min(...xs);
@@ -18,12 +27,10 @@ bigint.min();
 // null
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
-
-[:running:]: https://npm.runkit.com/@extra-bigint/min
-[:package:]: https://www.npmjs.com/package/@extra-bigint/min
-[:moon:]: https://www.npmjs.com/package/@extra-bigint/min.min
-[:ledger:]: https://unpkg.com/@extra-bigint/min/
-[:vhs:]: https://asciinema.org/a/342776

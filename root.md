@@ -1,4 +1,14 @@
-Gives nth root of value. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gives nth root of value.<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-bigint/root),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
+🏃 [RunKit](https://npm.runkit.com/@extra-bigint/root),
+🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/root.min),
+📜 [Files](https://unpkg.com/@extra-bigint/root/),
+📰 [JSDoc](https://nodef.github.io/extra-bigint/),
+📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+
+<br>
+
 
 ```javascript
 bigint.root(x, [n]);
@@ -25,13 +35,11 @@ bigint.root(-16n, 2n);
 // null
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Math.pow: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/pow)
 - [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method)
-
-[:running:]: https://npm.runkit.com/@extra-bigint/root
-[:package:]: https://www.npmjs.com/package/@extra-bigint/root
-[:moon:]: https://www.npmjs.com/package/@extra-bigint/root.min
-[:ledger:]: https://unpkg.com/@extra-bigint/root/
-[:vhs:]: https://asciinema.org/a/342777

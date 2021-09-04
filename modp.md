@@ -1,5 +1,15 @@
-Gets remainder of x/y with +ve sign (euclidean division). [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Gets remainder of x/y with +ve sign (euclidean division).<br>
+📦 [NPM](https://www.npmjs.com/package/@extra-bigint/modp),
+😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
+🏃 [RunKit](https://npm.runkit.com/@extra-bigint/modp),
+🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/modp.min),
+📜 [Files](https://unpkg.com/@extra-bigint/modp/),
+📰 [JSDoc](https://nodef.github.io/extra-bigint/),
+📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+
 > Similar: [rem], [mod], [modp].
+
+<br>
 
 ```javascript
 bigint.modp(x, y);
@@ -20,15 +30,14 @@ bigint.modp(1n, -10n);
 // 1n
 ```
 
-### references
+<br>
+<br>
+
+
+## References
 
 - [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
 
-[:running:]: https://npm.runkit.com/@extra-bigint/modp
-[:package:]: https://www.npmjs.com/package/@extra-bigint/modp
-[:moon:]: https://www.npmjs.com/package/@extra-bigint/modp.min
-[:ledger:]: https://unpkg.com/@extra-bigint/modp/
 [rem]: https://github.com/nodef/extra-bigint/wiki/rem
 [mod]: https://github.com/nodef/extra-bigint/wiki/mod
 [modp]: https://github.com/nodef/extra-bigint/wiki/modp
-[:vhs:]: https://asciinema.org/a/343055
