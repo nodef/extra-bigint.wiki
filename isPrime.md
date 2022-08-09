@@ -1,30 +1,34 @@
-Checks if value is prime.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/is-prime),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/is-prime),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/is-prime.min),
-📜 [Files](https://unpkg.com/@extra-bigint/is-prime/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Check if bigint is prime.
+
+> Similar: [properDivisors], [primeFactors], [primeExponentials], [isPrime].
 
 <br>
 
 ```javascript
-bigint.isPrime(x);
+function isPrime(x)
 // x: a bigint
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.isPrime(7n);
-// true
 
-bigint.isPrime(700666007n);
-// true
+xbigint.isPrime(7n);
+// → true
 
-bigint.isPrime(21n);
-// false
+xbigint.isPrime(53n);
+// → true
+
+xbigint.isPrime(4n);
+// → false
+
+xbigint.isPrime(1n);
+// → false
+
+xbigint.isPrime(0n);
+// → false
 ```
 
 <br>
@@ -33,6 +37,10 @@ bigint.isPrime(21n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
-- [Palindromic prime](https://en.wikipedia.org/wiki/Palindromic_prime)
-- [Prime number](https://en.wikipedia.org/wiki/Prime_number)
+- [Prime number: Wikipedia](https://en.wikipedia.org/wiki/Prime_number)
+
+
+[properDivisors]: https://github.com/nodef/extra-bigint/wiki/properDivisors
+[isPrime]: https://github.com/nodef/extra-bigint/wiki/isPrime
+[primeFactors]: https://github.com/nodef/extra-bigint/wiki/primeFactors
+[primeExponentials]: https://github.com/nodef/extra-bigint/wiki/primeExponentials

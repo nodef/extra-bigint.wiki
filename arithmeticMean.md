@@ -1,30 +1,29 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/arithmetic-mean),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/arithmetic-mean),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/arithmetic-mean.min),
-📜 [Files](https://unpkg.com/@extra-bigint/arithmetic-mean/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the arithmetic mean of bigints (µ).
+
+> Similar: [arithmethicMean], [geometricMean], [harmonicMean], [quadriaticMean], [cubicMean].<br>
+> Similar: [arithmethicMean], [median], [modes], [variance], [range].
 
 <br>
 
 ```javascript
-bigint.arithmeticMean(x);
-// x: a bigint
+function arithmeticMean(...xs)
+// xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.arithmeticMean(-5n);
-// 5n
 
-bigint.arithmeticMean(5n);
-// 5n
+xbigint.arithmethicMean(1n, 2n);
+// → 1n
 
-bigint.arithmeticMean(0n);
-// 0n
+xbigint.arithmethicMean(1n, 2n, 3n);
+// → 2n
+
+xbigint.arithmethicMean(1n, 2n, 3n, 4n);
+// → 2n
 ```
 
 <br>
@@ -33,4 +32,15 @@ bigint.arithmeticMean(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Arithmetic mean: Wikipedia](https://en.wikipedia.org/wiki/Arithmetic_mean)
+
+
+[arithmethicMean]: https://github.com/nodef/extra-math/wiki/arithmethicMean
+[median]: https://github.com/nodef/extra-bigint/wiki/median
+[modes]: https://github.com/nodef/extra-bigint/wiki/modes
+[variance]: https://github.com/nodef/extra-bigint/wiki/variance
+[range]: https://github.com/nodef/extra-bigint/wiki/range
+[geometricMean]: https://github.com/nodef/extra-bigint/wiki/geometricMean
+[harmonicMean]: https://github.com/nodef/extra-bigint/wiki/harmonicMean
+[quadriaticMean]: https://github.com/nodef/extra-bigint/wiki/quadriaticMean
+[cubicMean]: https://github.com/nodef/extra-bigint/wiki/cubicMean

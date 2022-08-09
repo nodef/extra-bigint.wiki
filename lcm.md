@@ -1,30 +1,28 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/lcm),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/lcm),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/lcm.min),
-📜 [Files](https://unpkg.com/@extra-bigint/lcm/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the least common multiple of bigints.
+
+> Similar: [gcd], [lcm].
 
 <br>
 
 ```javascript
-bigint.lcm(x);
-// x: a bigint
+function lcm(...xs)
+// xs: a list of bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.lcm(-5n);
-// 5n
 
-bigint.lcm(5n);
-// 5n
+xbigint.lcm(2n, 3n);
+// → 6n
 
-bigint.lcm(0n);
-// 0n
+xbigint.lcm(2n, 3n, 4n);
+// → 12n
+
+xbigint.lcm(2n, 3n, 4n, 5n);
+// → 60n
 ```
 
 <br>
@@ -33,4 +31,8 @@ bigint.lcm(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Least common multiple: Wikipedia](https://en.wikipedia.org/wiki/Least_common_multiple)
+
+
+[gcd]: https://github.com/nodef/extra-bigint/wiki/gcd
+[lcm]: https://github.com/nodef/extra-bigint/wiki/lcm

@@ -1,30 +1,28 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/harmonic-mean),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/harmonic-mean),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/harmonic-mean.min),
-📜 [Files](https://unpkg.com/@extra-bigint/harmonic-mean/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the harmonic mean of bigints.
+
+> Similar: [arithmethicMean], [geometricMean], [harmonicMean], [quadriaticMean], [cubicMean].
 
 <br>
 
 ```javascript
-bigint.harmonicMean(x);
-// x: a bigint
+function harmonicMean(...xs)
+// xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.harmonicMean(-5n);
-// 5n
 
-bigint.harmonicMean(5n);
-// 5n
+xbigint.harmonicMean(1n, 2n);
+// → 1n  (4/3)
 
-bigint.harmonicMean(0n);
-// 0n
+xbigint.harmonicMean(1n, 2n, 3n);
+// → 1n  (18/11)
+
+xbigint.harmonicMean(1n, 2n, 3n, 4n);
+// → 1n  (48/25)
 ```
 
 <br>
@@ -33,4 +31,11 @@ bigint.harmonicMean(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Harmonic mean: Wikipedia](https://en.wikipedia.org/wiki/Harmonic_mean)
+
+
+[arithmethicMean]: https://github.com/nodef/extra-math/wiki/arithmethicMean
+[harmonicMean]: https://github.com/nodef/extra-bigint/wiki/harmonicMean
+[geometricMean]: https://github.com/nodef/extra-bigint/wiki/geometricMean
+[quadriaticMean]: https://github.com/nodef/extra-bigint/wiki/quadriaticMean
+[cubicMean]: https://github.com/nodef/extra-bigint/wiki/cubicMean

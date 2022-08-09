@@ -1,30 +1,25 @@
-Gives base-10 logarithm of value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/log10),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/log10),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/log10.min),
-📜 [Files](https://unpkg.com/@extra-bigint/log10/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the base-10 logarithm of a bigint.
+
+> Similar: [log2], [log10].
 
 <br>
 
 ```javascript
-bigint.log10(x);
+function log10(x)
 // x: a bigint
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.log10(100n);
-// 2n
 
-bigint.log10(99n);
-// 1n
+xbigint.log10(81n);
+// → 1n
 
-bigint.log10(0n);
-// null
+xbigint.log10(999n);
+// → 2n
 ```
 
 <br>
@@ -33,4 +28,8 @@ bigint.log10(0n);
 
 ## References
 
-- [Math.log10: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/log10)
+- [Math.log10(): MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/log10)
+
+
+[log10]: https://github.com/nodef/extra-bigint/wiki/log10
+[log2]: https://github.com/nodef/extra-bigint/wiki/log2

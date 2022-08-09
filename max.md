@@ -1,30 +1,28 @@
-Gives largest value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/max),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/max),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/max.min),
-📜 [Files](https://unpkg.com/@extra-bigint/max/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the largest bigint.
+
+> Similar: [min], [max], [range].
 
 <br>
 
 ```javascript
-bigint.max(...xs);
+function max(...xs)
 // xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.max(5n, 3n, 8n);
-// 8n
 
-bigint.max(5n, 3n, -8n);
-// 5n
+xbigint.max(1n, 7n);
+// → 7n
 
-bigint.max();
-// null
+xbigint.max(8n, 7n, 6n);
+// → 8n
+
+xbigint.max(7n, 8n, 6n);
+// → 8n
 ```
 
 <br>
@@ -33,4 +31,9 @@ bigint.max();
 
 ## References
 
-- [Math.max: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+- [Math.max(): MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/max)
+
+
+[max]: https://github.com/nodef/extra-bigint/wiki/max
+[min]: https://github.com/nodef/extra-bigint/wiki/min
+[range]: https://github.com/nodef/extra-bigint/wiki/range

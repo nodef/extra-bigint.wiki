@@ -1,36 +1,30 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/product),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/product),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/product.min),
-📜 [Files](https://unpkg.com/@extra-bigint/product/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the product of bigints (∏).
+
+> Similar: [sum], [product].
 
 <br>
 
 ```javascript
-bigint.product(x);
-// x: a bigint
+function product(...xs)
+// xs: bigints
 ```
+
+<br>
 
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.product(-5n);
-// 5n
 
-bigint.product(5n);
-// 5n
+xbigint.product(1n, 2n);
+// → 2n
 
-bigint.product(0n);
-// 0n
+xbigint.product(1n, 2n, 3n);
+// → 6n
+
+xbigint.product(1n, 2n, 3n, 4n);
+// → 24n
 ```
 
-<br>
-<br>
 
-
-## References
-
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+[sum]: https://github.com/nodef/extra-bigint/wiki/sum
+[product]: https://github.com/nodef/extra-bigint/wiki/product

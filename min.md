@@ -1,30 +1,28 @@
-Gives smallest value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/min),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/min),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/min.min),
-📜 [Files](https://unpkg.com/@extra-bigint/min/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the smallest bigint.
+
+> Similar: [min], [max], [range].
 
 <br>
 
 ```javascript
-bigint.min(...xs);
+function min(...xs)
 // xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.min(5n, 3n, 8n);
-// 3n
 
-bigint.min(5n, 3n, -8n);
-// -8n
+xbigint.min(1n, 7n);
+// → 1n
 
-bigint.min();
-// null
+xbigint.min(8n, 7n, 6n);
+// → 6n
+
+xbigint.min(7n, 8n, 6n);
+// → 6n
 ```
 
 <br>
@@ -33,4 +31,9 @@ bigint.min();
 
 ## References
 
-- [Math.min: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
+- [Math.min(): MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/min)
+
+
+[min]: https://github.com/nodef/extra-bigint/wiki/min
+[max]: https://github.com/nodef/extra-bigint/wiki/max
+[range]: https://github.com/nodef/extra-bigint/wiki/range

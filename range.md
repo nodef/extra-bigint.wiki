@@ -1,30 +1,29 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/range),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/range),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/range.min),
-📜 [Files](https://unpkg.com/@extra-bigint/range/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the minimum and maximum bigint.
+
+> Similar: [min], [max], [range].<br>
+> Similar: [mean], [median], [modes], [variance], [range].
 
 <br>
 
 ```javascript
-bigint.range(x);
-// x: a bigint
+function range(...xs)
+// xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.range(-5n);
-// 5n
 
-bigint.range(5n);
-// 5n
+xbigint.range(1n, 7n);
+// → [1n, 7n]
 
-bigint.range(0n);
-// 0n
+xbigint.range(1n, 7n, 6n);
+// → [1n, 7n]
+
+xbigint.range(1n, 7n, 8n, 6n);
+// → [1n, 8n]
 ```
 
 <br>
@@ -33,4 +32,13 @@ bigint.range(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Range (statistics): Wikipedia](https://en.wikipedia.org/wiki/Range_(statistics))
+
+
+[mean]: https://github.com/nodef/extra-bigint/wiki/mean
+[median]: https://github.com/nodef/extra-bigint/wiki/median
+[modes]: https://github.com/nodef/extra-bigint/wiki/modes
+[variance]: https://github.com/nodef/extra-bigint/wiki/variance
+[range]: https://github.com/nodef/extra-bigint/wiki/range
+[min]: https://github.com/nodef/extra-bigint/wiki/min
+[max]: https://github.com/nodef/extra-bigint/wiki/max

@@ -1,30 +1,26 @@
-Gives length of hypotenuse.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/hypot),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/hypot),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/hypot.min),
-📜 [Files](https://unpkg.com/@extra-bigint/hypot/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the length of hypotenuse.
 
 <br>
 
 ```javascript
-bigint.hypot(...xs);
-// xs: lengths of perpendicular sides
+function hypot(...xs)
+// xs: lengths of perpendicular sides (x, y, z, ...)
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.hypot(3n, 4n);
-// 5n
 
-bigint.hypot(2n, 3n, 6n);
-// 7n
+xbigint.hypot(3n, 4n);
+// → 5n
 
-bigint.hypot();
-// 0n
+xbigint.hypot(8n, 15n);
+// → 17n
+
+xbigint.hypot(6n, 8n);
+// → 10n
 ```
 
 <br>
@@ -33,4 +29,7 @@ bigint.hypot();
 
 ## References
 
-- [Math.hypot: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/hypot)
+- [Math.hypot(): MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/hypot)
+
+
+[hypot]: https://github.com/nodef/extra-bigint/wiki/hypot

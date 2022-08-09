@@ -1,38 +1,32 @@
-Gives nth root of value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/root),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/root),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/root.min),
-📜 [Files](https://unpkg.com/@extra-bigint/root/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the nth root of a bigint.
+
+> Similar: [sqrt], [cbrt], [root].
 
 <br>
 
-
 ```javascript
-bigint.root(x, [n]);
+function root(x, n)
 // x: a bigint
 // n: nth root (1n)
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.root(8n, 3n);
-// 2n
 
-bigint.root(7n, 3n);
-// 1n
+xbigint.root(25n, 2n);
+// → 5n
 
-bigint.root(-27n, 3n);
-// -3n
+xbigint.root(-8n, 3n);
+// → -2n
 
-bigint.root(16n, 2n);
-// 4n
+xbigint.root(81n, 4n);
+// → 3n
 
-bigint.root(-16n, 2n);
-// null
+xbigint.root(99n, 4n);
+// → 3n
 ```
 
 <br>
@@ -41,5 +35,9 @@ bigint.root(-16n, 2n);
 
 ## References
 
-- [Math.pow: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/pow)
-- [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method)
+- [alawatthe/MathLib root.ts](https://github.com/alawatthe/MathLib/blob/master/src/Functn/functions/root.ts)
+
+
+[sqrt]: https://github.com/nodef/extra-bigint/wiki/sqrt
+[cbrt]: https://github.com/nodef/extra-bigint/wiki/cbrt
+[root]: https://github.com/nodef/extra-bigint/wiki/root

@@ -1,33 +1,29 @@
-Gets remainder of x/y with +ve sign (euclidean division).<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/modp),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/modp),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/modp.min),
-📜 [Files](https://unpkg.com/@extra-bigint/modp/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the remainder of x/y with +ve sign (euclidean division).
 
 > Similar: [rem], [mod], [modp].
 
 <br>
 
 ```javascript
-bigint.modp(x, y);
+function modp(x, y)
 // x: dividend
 // y: divisor
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.modp(1n, 10n);
-// 1n
 
-bigint.modp(-1n, 10n);
-// 9n
+xbigint.modp(1n, 10n);
+// → 1n
 
-bigint.modp(1n, -10n);
-// 1n
+xbigint.modp(-1n, 10n);
+// → 9n
+
+xbigint.modp(1n, -10n);
+// → 1n
 ```
 
 <br>
@@ -36,7 +32,8 @@ bigint.modp(1n, -10n);
 
 ## References
 
-- [Modulo operation](https://en.wikipedia.org/wiki/Modulo_operation)
+- [Modulo operation: Wikipedia](https://en.wikipedia.org/wiki/Modulo_operation)
+
 
 [rem]: https://github.com/nodef/extra-bigint/wiki/rem
 [mod]: https://github.com/nodef/extra-bigint/wiki/mod

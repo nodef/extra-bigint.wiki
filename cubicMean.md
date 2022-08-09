@@ -1,30 +1,28 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/cubic-mean),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/cubic-mean),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/cubic-mean.min),
-📜 [Files](https://unpkg.com/@extra-bigint/cubic-mean/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the cubic mean of bigints.
+
+> Similar: [arithmethicMean], [geometricMean], [harmonicMean], [quadriaticMean], [cubicMean].
 
 <br>
 
 ```javascript
-bigint.cubicMean(x);
-// x: a bigint
+function cubicMean(...xs)
+// xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.cubicMean(-5n);
-// 5n
 
-bigint.cubicMean(5n);
-// 5n
+xbigint.cubicMean(1n, 2n);
+// → 1n  (Math.cbrt(9/2))
 
-bigint.cubicMean(0n);
-// 0n
+xbigint.cubicMean(1n, 2n, 3n);
+// → 2n  (Math.cbrt(36/3))
+
+xbigint.cubicMean(1n, 2n, 3n, 4n);
+// → 2n  (Math.cbrt(100/4))
 ```
 
 <br>
@@ -33,4 +31,11 @@ bigint.cubicMean(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Cubic mean: Wikipedia](https://en.wikipedia.org/wiki/Cubic_mean)
+
+
+[arithmethicMean]: https://github.com/nodef/extra-math/wiki/arithmethicMean
+[cubicMean]: https://github.com/nodef/extra-bigint/wiki/cubicMean
+[geometricMean]: https://github.com/nodef/extra-bigint/wiki/geometricMean
+[harmonicMean]: https://github.com/nodef/extra-bigint/wiki/harmonicMean
+[quadriaticMean]: https://github.com/nodef/extra-bigint/wiki/quadriaticMean

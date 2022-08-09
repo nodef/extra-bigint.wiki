@@ -1,30 +1,25 @@
-Gives square root of value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/sqrt),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/sqrt),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/sqrt.min),
-📜 [Files](https://unpkg.com/@extra-bigint/sqrt/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the square root of a bigint.
+
+> Similar: [sqrt], [cbrt], [root].
 
 <br>
 
 ```javascript
-bigint.sqrt(x);
+function sqrt(x)
 // x: a bigint
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.sqrt(16n, 2n);
-// 4n
 
-bigint.sqrt(15n, 2n);
-// 3n
+xbigint.sqrt(81n);
+// → 9n
 
-bigint.sqrt(-16n, 2n);
-// null
+xbigint.sqrt(99n);
+// → 9n
 ```
 
 <br>
@@ -33,6 +28,9 @@ bigint.sqrt(-16n, 2n);
 
 ## References
 
-- [Math.sqrt: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/aqrt)
-- [Integer square root](https://en.wikipedia.org/wiki/Integer_square_root)
-- [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method)
+- [Math.sqrt(): MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/sqrt)
+
+
+[sqrt]: https://github.com/nodef/extra-bigint/wiki/sqrt
+[cbrt]: https://github.com/nodef/extra-bigint/wiki/cbrt
+[root]: https://github.com/nodef/extra-bigint/wiki/root

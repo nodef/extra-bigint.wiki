@@ -1,36 +1,30 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/sum),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/sum),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/sum.min),
-📜 [Files](https://unpkg.com/@extra-bigint/sum/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the sum of bigints (Σ).
+
+> Similar: [sum], [product].
 
 <br>
 
 ```javascript
-bigint.sum(x);
-// x: a bigint
+function sum(...xs)
+// xs: bigints
 ```
+
+<br>
 
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.sum(-5n);
-// 5n
 
-bigint.sum(5n);
-// 5n
+xbigint.sum(1n, 2n);
+// → 3n
 
-bigint.sum(0n);
-// 0n
+xbigint.sum(1n, 2n, 3n);
+// → 6n
+
+xbigint.sum(1n, 2n, 3n, 4n);
+// → 10n
 ```
 
-<br>
-<br>
 
-
-## References
-
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+[sum]: https://github.com/nodef/extra-bigint/wiki/sum
+[product]: https://github.com/nodef/extra-bigint/wiki/product

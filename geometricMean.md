@@ -1,30 +1,28 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/geometric-mean),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/geometric-mean),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/geometric-mean.min),
-📜 [Files](https://unpkg.com/@extra-bigint/geometric-mean/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the geometric mean of bigints.
+
+> Similar: [arithmethicMean], [geometricMean], [harmonicMean], [quadriaticMean], [cubicMean].
 
 <br>
 
 ```javascript
-bigint.geometricMean(x);
-// x: a bigint
+function geometricMean(...xs)
+// xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.geometricMean(-5n);
-// 5n
 
-bigint.geometricMean(5n);
-// 5n
+xbigint.geometricMean(1n, 2n);
+// → 1n  (Math.sqrt(2))
 
-bigint.geometricMean(0n);
-// 0n
+xbigint.geometricMean(1n, 2n, 3n);
+// → 1n  (Math.cbrt(6))
+
+xbigint.geometricMean(1n, 2n, 3n, 4n);
+// → 2n  (Math.pow(24, 1/4))
 ```
 
 <br>
@@ -33,4 +31,11 @@ bigint.geometricMean(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Geometric mean: Wikipedia](https://en.wikipedia.org/wiki/Geometric_mean)
+
+
+[arithmethicMean]: https://github.com/nodef/extra-math/wiki/arithmethicMean
+[geometricMean]: https://github.com/nodef/extra-bigint/wiki/geometricMean
+[harmonicMean]: https://github.com/nodef/extra-bigint/wiki/harmonicMean
+[quadriaticMean]: https://github.com/nodef/extra-bigint/wiki/quadriaticMean
+[cubicMean]: https://github.com/nodef/extra-bigint/wiki/cubicMean

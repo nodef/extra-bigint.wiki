@@ -1,36 +1,29 @@
-Gives value ≤ x/y.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/floor-div),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/floor-div),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/floor-div.min),
-📜 [Files](https://unpkg.com/@extra-bigint/floor-div/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Perform floor-divison of two bigints (\\).
 
-> Similar: [ceilDiv], [floorDiv].
+> Similar: [floorDiv], [ceilDiv], [roundDiv].
 
 <br>
 
 ```javascript
-bigint.floorDiv(x, y);
+function floorDiv(x, y)
 // x: dividend
 // y: divisor
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.floorDiv(1n, 10n);
-// 0n
 
-bigint.floorDiv(-1n, 10n);
-// -1n
+xbigint.floorDiv(15n, 4n);
+// → 3n
 
-bigint.floorDiv(1n, -10n);
-// -1n
+xbigint.floorDiv(2n, 2n);
+// → 1n
 
-bigint.floorDiv(-1n, -10n);
-// 0n
+xbigint.floorDiv(-15n, 4n);
+// → -4n
 ```
 
 <br>
@@ -39,7 +32,9 @@ bigint.floorDiv(-1n, -10n);
 
 ## References
 
-- [Math.floor: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/floor)
+- [Fast floor of a signed integer division in C / C++](https://stackoverflow.com/questions/46265403/fast-floor-of-a-signed-integer-division-in-c-c)
 
-[ceilDiv]: https://github.com/nodef/extra-bigint/wiki/ceilDiv
+
 [floorDiv]: https://github.com/nodef/extra-bigint/wiki/floorDiv
+[ceilDiv]: https://github.com/nodef/extra-bigint/wiki/ceilDiv
+[roundDiv]: https://github.com/nodef/extra-bigint/wiki/roundDiv

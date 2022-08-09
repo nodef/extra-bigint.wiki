@@ -1,30 +1,28 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/gcd),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/gcd),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/gcd.min),
-📜 [Files](https://unpkg.com/@extra-bigint/gcd/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the greatest common divisor of bigints.
+
+> Similar: [gcd], [lcm].
 
 <br>
 
 ```javascript
-bigint.gcd(x);
-// x: a bigint
+function gcd(...xs)
+// xs: a list of bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.gcd(-5n);
-// 5n
 
-bigint.gcd(5n);
-// 5n
+xbigint.gcd(6n, 15n);
+// → 3n
 
-bigint.gcd(0n);
-// 0n
+xbigint.gcd(6n, 15n, 21n);
+// → 3n
+
+xbigint.gcd(6n, 15n, 20n);
+// → 1n
 ```
 
 <br>
@@ -33,4 +31,9 @@ bigint.gcd(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Fastest way to compute the greatest common divisor](https://lemire.me/blog/2013/12/26/fastest-way-to-compute-the-greatest-common-divisor/)
+- [Euclidean algorithm: Wikipedia](https://en.wikipedia.org/wiki/Euclidean_algorithm)
+
+
+[gcd]: https://github.com/nodef/extra-bigint/wiki/gcd
+[lcm]: https://github.com/nodef/extra-bigint/wiki/lcm

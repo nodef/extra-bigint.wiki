@@ -1,30 +1,25 @@
-Gives cube root of value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/cbrt),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/cbrt),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/cbrt.min),
-📜 [Files](https://unpkg.com/@extra-bigint/cbrt/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the cube root of a bigint.
+
+> Similar: [sqrt], [cbrt], [root].
 
 <br>
 
 ```javascript
-bigint.cbrt(x);
+function cbrt(x)
 // x: a bigint
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.cbrt(8n);
-// 2n
 
-bigint.cbrt(7n);
-// 1n
+xbigint.cbrt(27n);
+// → 3n
 
-bigint.cbrt(-27n);
-// -3n
+xbigint.cbrt(99n);
+// → 4n
 ```
 
 <br>
@@ -33,5 +28,9 @@ bigint.cbrt(-27n);
 
 ## References
 
-- [Math.cbrt: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/cbrt)
-- [Newton's method](https://en.wikipedia.org/wiki/Newton%27s_method)
+- [Math.cbrt(): MDN Web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/cbrt)
+
+
+[cbrt]: https://github.com/nodef/extra-bigint/wiki/cbrt
+[sqrt]: https://github.com/nodef/extra-bigint/wiki/sqrt
+[root]: https://github.com/nodef/extra-bigint/wiki/root

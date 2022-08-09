@@ -1,36 +1,29 @@
-Gives value ≥ x/y.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/ceil-div),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/ceil-div),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/ceil-div.min),
-📜 [Files](https://unpkg.com/@extra-bigint/ceil-div/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Perform ceiling-divison of two bigints.
 
-> Similar: [ceilDiv], [floorDiv].
+> Similar: [floorDiv], [ceilDiv], [roundDiv].
 
 <br>
 
 ```javascript
-bigint.ceilDiv(x, y);
+function ceilDiv(x, y)
 // x: dividend
 // y: divisor
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.ceilDiv(1n, 10n);
-// 1n
 
-bigint.ceilDiv(-1n, 10n);
-// 0n
+xbigint.ceilDiv(15n, 4n);
+// → 4n
 
-bigint.ceilDiv(1n, -10n);
-// 0n
+xbigint.ceilDiv(2n, 2n);
+// → 1n
 
-bigint.ceilDiv(-1n, -10n);
-// 1n
+xbigint.ceilDiv(-15n, 4n);
+// → -3n
 ```
 
 <br>
@@ -39,7 +32,9 @@ bigint.ceilDiv(-1n, -10n);
 
 ## References
 
-- [Math.ceil: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/ceil)
+- [Fast ceiling of an integer division in C / C++](https://stackoverflow.com/questions/2745074/fast-ceiling-of-an-integer-division-in-c-c)
+
 
 [ceilDiv]: https://github.com/nodef/extra-bigint/wiki/ceilDiv
 [floorDiv]: https://github.com/nodef/extra-bigint/wiki/floorDiv
+[roundDiv]: https://github.com/nodef/extra-bigint/wiki/roundDiv

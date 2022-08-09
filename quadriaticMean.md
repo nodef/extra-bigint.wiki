@@ -1,30 +1,28 @@
-Gives absolute value.<br>
-📦 [NPM](https://www.npmjs.com/package/@extra-bigint/quadriatic-mean),
-😺 [GitHub](https://github.com/orgs/nodef/packages?repo_name=extra-bigint),
-🏃 [RunKit](https://npm.runkit.com/@extra-bigint/quadriatic-mean),
-🌔 [Minified](https://www.npmjs.com/package/@extra-bigint/quadriatic-mean.min),
-📜 [Files](https://unpkg.com/@extra-bigint/quadriatic-mean/),
-📰 [JSDoc](https://nodef.github.io/extra-bigint/),
-📘 [Wiki](https://github.com/nodef/extra-bigint/wiki/).
+Find the quadriatic mean of bigints.
+
+> Similar: [arithmethicMean], [geometricMean], [harmonicMean], [quadriaticMean], [cubicMean].
 
 <br>
 
 ```javascript
-bigint.quadriaticMean(x);
-// x: a bigint
+function quadriaticMean(...xs)
+// xs: bigints
 ```
 
+<br>
+
 ```javascript
-const bigint = require('extra-bigint');
+const xbigint = require('extra-bigint');
 
-bigint.quadriaticMean(-5n);
-// 5n
 
-bigint.quadriaticMean(5n);
-// 5n
+xbigint.quadriaticMean(1n, 2n);
+// → 1n  (Math.sqrt(5/2))
 
-bigint.quadriaticMean(0n);
-// 0n
+xbigint.quadriaticMean(1n, 2n, 3n);
+// → 2n  (Math.sqrt(14/3))
+
+xbigint.quadriaticMean(1n, 2n, 3n, 4n);
+// → 2n  (Math.sqrt(30/4))
 ```
 
 <br>
@@ -33,4 +31,11 @@ bigint.quadriaticMean(0n);
 
 ## References
 
-- [Math.abs: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/abs)
+- [Root mean square: Wikipedia](https://en.wikipedia.org/wiki/Root_mean_square)
+
+
+[arithmethicMean]: https://github.com/nodef/extra-math/wiki/arithmethicMean
+[quadriaticMean]: https://github.com/nodef/extra-bigint/wiki/quadriaticMean
+[geometricMean]: https://github.com/nodef/extra-bigint/wiki/geometricMean
+[harmonicMean]: https://github.com/nodef/extra-bigint/wiki/harmonicMean
+[cubicMean]: https://github.com/nodef/extra-bigint/wiki/cubicMean
